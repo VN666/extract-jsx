@@ -1,0 +1,51 @@
+{
+  "name": "extract-jsx",
+  "version": "1.0.0",
+  "description": "CLI tool to extract files that contain JSX syntax, including JSX inside .vue files, and output statistical results.",
+  "main": "bin/extract-jsx.js",
+  "bin": {
+    "jsx": "./bin/extract-jsx.js"
+  },
+  "keywords": [
+    "jsx",
+    "vue",
+    "cli",
+    "babel",
+    "parser",
+    "vue-jsx",
+    "ast",
+    "tooling"
+  ],
+  "files": [
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "vn666",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vn666/extract-jsx.git"
+  },
+  "bugs": {
+    "url": "https://github.com/vn666/extract-jsx/issues"
+  },
+  "homepage": "https://github.com/vn666/extract-jsx#readme",
+  "license": "MIT",
+  "dependencies": {
+    "@babel/parser": "^7.24.0",
+    "@babel/traverse": "^7.24.0",
+    "@vue/compiler-sfc": "^3.4.21",
+    "glob": "^10.3.10",
+    "minimist": "^1.2.8"
+  },
+  "devDependencies": {
+    "eslint": "^8.56.0",
+    "prettier": "^3.2.5"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
